@@ -46,15 +46,15 @@
   <a href="https://github.com/Risky-code21">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://linkedin.com/in/USERNAME_LINKEDIN">
+  <a href="https://linkedin.com/in/i-putu-risky-andika-putra-4a320533a">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/USERNAME_IG">
+  <a href="https://instagram.com/risky.21pl">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
 
 <!-- Gelombang SVG Biru Solid TypeScript -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=120&section=footer&text=Thanks%20for%20visiting!%20Keep%20Building%20%F0%9F%9A%80&fontSize=20&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=120&section=footer&text=Thanks%20for%20visiting!%20Keep%20Building%20%F0%9F%9A%80&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%" />
 </p>
