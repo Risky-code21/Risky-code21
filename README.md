@@ -1,11 +1,18 @@
-<h1 align="center">👋 Hi there, I'm Risky Andika</h1>
-<h3 align="center">A passionate developer from Bali, Indonesia</h3>
+<!-- Header Banner (Capsule Render - selaras dengan Footer) -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=200&section=header&text=Hi%20there%2C%20I'm%20Risky%20Andika&desc=A%20passionate%20developer%20from%20Bali%2C%20Indonesia&fontSize=34&descSize=16&fontAlignY=38&descAlignY=58&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header Banner" />
+</p>
 
-<!-- Efek teks mengetik (Typing SVG) -->
+<!-- Efek Teks Mengetik (Typing SVG) -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineer;IoT+Enthusiast;React+%26+Node.js+Developer&color=3178C6&center=true&width=400&height=50" alt="Typing SVG">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Software+Engineer;IoT+Enthusiast;Full-Stack+%26+Embedded+Developer&color=3178C6&center=true&width=420&height=45" alt="Typing SVG" />
   </a>
+</p>
+
+<!-- Profile Views Counter -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Risky-code21&label=Profile%20Views&color=3178C6&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
@@ -13,25 +20,48 @@
 ### 🚀 About Me
 - 🔭 I’m currently working on my personal project **AgroSense**
 - 🌱 I’m currently learning **React, Node.js, Cyber, & IoT with ESP32**
-- 👯 I’m looking to collaborate on **IoT innovations Project**
+- 👯 I’m looking to collaborate on **IoT Innovations Project**
 - 💬 Ask me about **Web Development, Laravel, & Hardware Engineering**
 - 📫 How to reach me: **iputuriskyandikaputra@gmail.com**
-- ⚡ Fun fact: **I love coding, customizing my workspace, and exploring any new various tools**
+- ⚡ Fun fact: **I love coding, customizing my workspace, and exploring new tools**
+
+---
 
 ### 🛠 Tech Stack
+
+**Frontend & Styling**
 <p align="left">
-  <!-- Badge dari Shields.io -->
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-### stats 📊
+**Backend & Database**
+<p align="left">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
+
+**IoT & Embedded Systems**
+<p align="left">
+  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
+</p>
+
+**Tools & Design**
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+</p>
+
+---
+
+### 📊 GitHub Stats
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Risky-code21&theme=tokyonight" alt="GitHub Streak" />
 </p>
@@ -54,7 +84,7 @@
   </a>
 </p>
 
-<!-- Gelombang SVG Biru Solid TypeScript -->
+<!-- Footer Banner (Capsule Render) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=120&section=footer&text=Thanks%20for%20visiting!%20Keep%20Building%20%F0%9F%9A%80&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=120&section=footer&text=Thanks%20for%20visiting!%20Keep%20Building%20%F0%9F%9A%80&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%" alt="Footer Banner" />
 </p>
