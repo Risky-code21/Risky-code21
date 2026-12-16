@@ -1,4 +1,4 @@
-<!-- Header Banner (Capsule Render - selaras dengan Footer) -->
+<!-- Header Banner (Capsule Render - Biru TypeScript) -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=200&section=header&text=Hi%20there%2C%20I'm%20Risky%20Andika&desc=A%20passionate%20developer%20from%20Bali%2C%20Indonesia&fontSize=34&descSize=16&fontAlignY=38&descAlignY=58&fontColor=ffffff&animation=fadeIn" width="100%" alt="Header Banner" />
 </p>
@@ -10,9 +10,13 @@
   </a>
 </p>
 
-<!-- Profile Views Counter -->
+<!-- GitHub Real Metrics (Pengganti Profile Views yang Akurat) -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Risky-code21&label=Profile%20Views&color=3178C6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Risky-code21?label=Followers&style=for-the-badge&color=3178C6&logo=github&logoColor=white" alt="Followers" />
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/Risky-code21?label=Total%20Stars&style=for-the-badge&color=3178C6&logo=github&logoColor=white" alt="Total Stars" />
+  &nbsp;
+  <img src="https://img.shields.io/badge/Focus-IoT%20%26%20Full--Stack-3178C6?style=for-the-badge&logo=espressif&logoColor=white" alt="Focus" />
 </p>
 
 ---
@@ -63,10 +67,18 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Risky-code21&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Risky-code21&show_icons=true&title_color=3178C6&icon_color=3178C6&text_color=c9d1d9&bg_color=0d1117&border_color=3178C6&card_width=495" alt="Risky's GitHub Stats" />
 </p>
 
---- 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Risky-code21&layout=compact&title_color=3178C6&text_color=c9d1d9&bg_color=0d1117&border_color=3178C6&card_width=495" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Risky-code21&background=0D1117&border=3178C6&stroke=3178C6&ring=3178C6&fire=3178C6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=3178C6&sideLabels=3178C6&dates=8B949E&card_width=495" alt="GitHub Streak" />
+</p>
+
+---
 
 ### 🌐 Connect With Me
 <p align="center">
@@ -81,7 +93,7 @@
   </a>
 </p>
 
-<!-- Footer Banner (Capsule Render) -->
+<!-- Footer Banner (Capsule Render - Biru TypeScript) -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=120&section=footer&text=Thanks%20for%20visiting!%20Keep%20Building%20%F0%9F%9A%80&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%" alt="Footer Banner" />
 </p>
