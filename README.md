@@ -97,3 +97,5 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=3178C6&height=120&section=footer&text=Thanks%20for%20visiting!%20Keep%20Building%20%F0%9F%9A%80&fontSize=24&fontColor=fff&animation=twinkling&fontAlignY=65" width="100%" alt="Footer Banner" />
 </p>
+
+ 
