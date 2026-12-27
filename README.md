@@ -68,6 +68,10 @@
 ### 📊 GitHub Stats
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Risky-code21&theme=github_dark" width="600" alt="GitHub Summary Stats" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Risky-code21&bg_color=0D1117&color=c9d1d9&line=3178C6&point=58a6ff&area=true&area_color=1f6feb&custom_title=Contribution%20Graph%20(Last%2030%20Days)&hide_border=false&border_color=3178C6" width="100%" alt="Contribution Graph" />
 </p>
 
